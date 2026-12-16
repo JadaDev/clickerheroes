@@ -1,0 +1,19 @@
+# Python caches and environments
+__pycache__/
+*.pyc
+.venv/
+
+# PyInstaller temporary output
+build/
+dist/
+*.spec.bak
+
+# Local/private settings
+editor_settings.json
+
+# OS and IDE files
+.vscode/
+.idea/
+*.user
+Thumbs.db
+.DS_Store
